@@ -13,7 +13,7 @@ I am currently a Postdoctoral Fellow in the Department of Industrial and Systems
 <span class='anchor' id='-service'></span>
 ## Clarification
 <p style="color: red; font-weight: bold;">
-  I have never submitted a paper to ICLR. The individual involved in the recent controversy is another researcher who shares my name.
+  To avoid any confusion, I would like to clarify that I have never submitted a paper to ICLR. The recent discussions concern another researcher with the same name.
 </p>
 
 
