@@ -10,6 +10,13 @@ redirect_from:
 I am currently a Postdoctoral Fellow in the Department of Industrial and Systems Engineering at The Hong Kong Polytechnic University, where I work with [Prof. Zhe Peng](https://peng-zhe.github.io/). Before joining PolyU, I was a Postdoctoral Fellow in the Department of Computer Science at City University of Hong Kong, working with [Prof. Cong Wang](https://www.cs.cityu.edu.hk/~congwang/). I received my Ph.D. in Computer Science from Shandong University in 2025 under the supervision of [Prof. Pengfei Hu](https://perfecthu.github.io/) and [Prof. Xiuzhen Cheng](https://www.cs.sdu.edu.cn/info/1070/2796.htm). My research interests include IoT security and privacy, wireless sensing, and side-channel analysis.
 
 
+<span class='anchor' id='-service'></span>
+## Clarification
+<p style="color: red; font-weight: bold;">
+  I have never submitted a paper to ICLR. The individual involved in the recent controversy is another researcher who shares my name.
+</p>
+
+
 <span class='anchor' id='-news'></span>
 ## Recent News
 - Glad to receive _**2026 UK National Edge AI Hub Future Star Award**_.
@@ -21,13 +28,6 @@ I am currently a Postdoctoral Fellow in the Department of Industrial and Systems
 - Our paper _"EMIRIS: Eavesdropping on Iris Information via Electromagnetic Side Channel"_ got accepted by _**NDSS 2025**_.
 
 - Our paper _"mmEcho: A mmWave-based Acoustic Eavesdropping Method"_ got accepted by _**IEEE S&P 2023**_.
-
-
-<span class='anchor' id='-service'></span>
-## Clarification
-<p style="color: red; font-weight: bold;">
-  I have never submitted a paper to ICLR. The individual involved in the recent controversy is another researcher who shares my name.
-</p>
 
 
 <span class='anchor' id='-service'></span>
