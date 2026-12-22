@@ -22,8 +22,11 @@ I am currently a Postdoctoral Fellow in the Department of Industrial and Systems
 
 - Our paper _"mmEcho: A mmWave-based Acoustic Eavesdropping Method"_ got accepted by _**IEEE S&P 2023**_.
 
+
+<span class='anchor' id='-service'></span>
+## Clarification
 <p style="color: red; font-weight: bold;">
-  Clarification: I have never submitted a paper to ICLR. The individual involved in the recent controversy is another researcher who shares my name.
+  I have never submitted a paper to ICLR. The individual involved in the recent controversy is another researcher who shares my name.
 </p>
 
 
