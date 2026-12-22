@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Wenhao Li (李文浩)"
+title: "Wenhao Li"
 author_profile: true
 redirect_from: 
   - /about/
